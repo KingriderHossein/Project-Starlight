@@ -1,0 +1,36 @@
+test_empty_test_set (test_input_standardization.TestInputParsing.test_empty_test_set) ... ok
+test_incorrect_token_count (test_input_standardization.TestInputParsing.test_incorrect_token_count) ... ok
+test_invalid_header (test_input_standardization.TestInputParsing.test_invalid_header) ... ok
+test_sample_data_and_labels (test_input_standardization.TestInputParsing.test_sample_data_and_labels) ... ok
+test_sample_header (test_input_standardization.TestInputParsing.test_sample_header) ... ok
+test_whitespace (test_input_standardization.TestInputParsing.test_whitespace) ... ok
+test_constant_training_feature (test_input_standardization.TestStandardization.test_constant_training_feature) ... ok
+test_empty_test_and_no_mutation (test_input_standardization.TestStandardization.test_empty_test_and_no_mutation) ... ok
+test_known_population_statistics (test_input_standardization.TestStandardization.test_known_population_statistics) ... ok
+test_no_test_leakage (test_input_standardization.TestStandardization.test_no_test_leakage) ... ok
+test_sample_zero_mean_unit_population_variance (test_input_standardization.TestStandardization.test_sample_zero_mean_unit_population_variance) ... ok
+test_single_training_sample (test_input_standardization.TestStandardization.test_single_training_sample) ... ok
+test_small_nonzero_variance (test_input_standardization.TestStandardization.test_small_nonzero_variance) ... ok
+test_alphabetical_tie (test_pca_bayes.TestBayes.test_alphabetical_tie) ... ok
+test_classification (test_pca_bayes.TestBayes.test_classification) ... ok
+test_log_likelihood (test_pca_bayes.TestBayes.test_log_likelihood) ... ok
+test_population_prior_mean_variance (test_pca_bayes.TestBayes.test_population_prior_mean_variance) ... ok
+test_prior_effect (test_pca_bayes.TestBayes.test_prior_effect) ... ok
+test_allowed_imports (test_pca_bayes.TestJudge.test_allowed_imports) ... ok
+test_constant_and_tie (test_pca_bayes.TestJudge.test_constant_and_tie) ... ok
+test_empty_input_and_test_set (test_pca_bayes.TestJudge.test_empty_input_and_test_set) ... ok
+test_sample_exact (test_pca_bayes.TestJudge.test_sample_exact) ... ok
+test_singleton_extension (test_pca_bayes.TestJudge.test_singleton_extension) ... ok
+test_all_constant_and_empty_projection (test_pca_bayes.TestPCA.test_all_constant_and_empty_projection) ... ok
+test_covariance_bessel (test_pca_bayes.TestPCA.test_covariance_bessel) ... ok
+test_covariance_singleton (test_pca_bayes.TestPCA.test_covariance_singleton) ... ok
+test_known_eigenpairs (test_pca_bayes.TestPCA.test_known_eigenpairs) ... ok
+test_msre_spectral_identity (test_pca_bayes.TestPCA.test_msre_spectral_identity) ... ok
+test_pca_order_and_full_reconstruction (test_pca_bayes.TestPCA.test_pca_order_and_full_reconstruction) ... ok
+test_random_symmetric_residual_and_orthogonality (test_pca_bayes.TestPCA.test_random_symmetric_residual_and_orthogonality) ... ok
+test_zero_matrix (test_pca_bayes.TestPCA.test_zero_matrix) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 3.779s
+
+OK
