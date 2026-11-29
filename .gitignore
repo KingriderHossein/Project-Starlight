@@ -1,0 +1,22 @@
+# Python local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+# Local source data and generated temporary data
+/data/raw/
+/data/processed/
+/archive.zip
+/star_classification.csv
+/data/archive.zip
+/data/star_classification.csv
+# Local environment secrets
+.env
+.env.*
+!.env.example
+# OS/editor
+.DS_Store
+Thumbs.db
